@@ -1,0 +1,32 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model files (optional but recommended)
+*.h5
+*.pt
+*.pth
+saved_model/
+
+# OS
+.DS_Store
+
+# Dataset
+data/
+xray-ai-diagnosis/data/
+
+# Models
+saved_model/
+*.h5
+*.pth
+*.pt
